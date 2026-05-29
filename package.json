@@ -1,0 +1,10 @@
+{
+  "name": "original-joes-pizzeria",
+  "version": "1.0.0",
+  "description": "Modern website for Original Joe's Pizzeria, Bronx NY",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Original Joe's Pizzeria · Bronx, NY — Authentic New York Pizza</title>
+  <meta name="description" content="Original Joe's Pizzeria on Williamsbridge Rd in the Bronx. Crust that snaps, sauce that's just right. Classic New York slices, signature pies, pasta, calzones & more. Rated 4.7★." />
+  <meta name="theme-color" content="#c1272d" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Original Joe's Pizzeria · Bronx, NY" />
+  <meta property="og:description" content="A neighborhood staple serving authentic New York-style pizza on Williamsbridge Rd. Crust that snaps. Sauce that's just right." />
+  <meta property="og:type" content="restaurant" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured data for SEO / Google rich results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Original Joe's Pizzeria",
+    "servesCuisine": ["Pizza", "Italian", "New York-style pizza"],
+    "priceRange": "$$",
+    "telephone": "+1-929-600-5959",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2136 Williamsbridge Rd",
+      "addressLocality": "Bronx",
+      "addressRegion": "NY",
+      "postalCode": "10461",
+      "addressCountry": "US"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "reviewCount": "129"
+    },
+    "openingHours": "Mo-Sa 10:00-22:00"
+  }
+  </script>
+</head>
+<body>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="brand" aria-label="Original Joe's Pizzeria home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="34" height="34" fill="none">
+            <circle cx="24" cy="24" r="22" fill="#c1272d"/>
+            <circle cx="24" cy="24" r="22" stroke="#f5c542" stroke-width="2.5"/>
+            <path d="M24 40 L12.5 17 Q24 12 35.5 17 Z" fill="#f5c542"/>
+            <path d="M12.5 17 Q24 11.5 35.5 17" stroke="#9c1d22" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <circle cx="20" cy="20.5" r="1.7" fill="#c1272d"/>
+            <circle cx="28" cy="21.5" r="1.7" fill="#c1272d"/>
+            <circle cx="23.5" cy="28" r="1.7" fill="#c1272d"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Original Joe's</span>
+          <span class="brand__sub">Pizzeria · The Bronx</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#signatures">Signatures</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#order">Order</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a href="tel:+19296005959" class="btn btn--nav-ghost">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.53 15.53 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.57 1 1 0 01-.24 1.02l-2.21 2.2z"/></svg>
+          Call
+        </a>
+        <a href="#order" class="btn btn--nav">Order Online</a>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Williamsbridge Rd · Est. in the neighborhood</p>
+      <h1 class="hero__title">A Slice of the<br /><span>Real Bronx</span></h1>
+      <p class="hero__lead">Crust that snaps instead of folding into a pillow. Sauce that's just right — never tart, never out of a jar. This is New York pizza the way it's supposed to be.</p>
+      <div class="hero__actions">
+        <a href="#order" class="btn btn--primary">Order Online</a>
+        <a href="#menu" class="btn btn--ghost">View the Menu</a>
+        <a href="tel:+19296005959" class="btn btn--ghost">(929) 600-5959</a>
+      </div>
+      <div class="hero__badges">
+        <div class="badge">
+          <span class="badge__stars" aria-hidden="true">★★★★★</span>
+          <span class="badge__text"><strong>4.7</strong> from 129+ reviews</span>
+        </div>
+        <div class="badge">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span class="badge__text">2136 Williamsbridge Rd</span>
+        </div>
+        <div class="badge">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span class="badge__text">Open Mon–Sat · 10–10</span>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Hand-Tossed Daily</span><span aria-hidden="true">•</span>
+      <span>Da Bronx Classic</span><span aria-hidden="true">•</span>
+      <span>Brick-Oven Flavor</span><span aria-hidden="true">•</span>
+      <span>Grandma & Sicilian</span><span aria-hidden="true">•</span>
+      <span>Fresh Mozzarella</span><span aria-hidden="true">•</span>
+      <span>Curbside Pickup</span><span aria-hidden="true">•</span>
+      <span>Hand-Tossed Daily</span><span aria-hidden="true">•</span>
+      <span>Da Bronx Classic</span><span aria-hidden="true">•</span>
+      <span>Brick-Oven Flavor</span><span aria-hidden="true">•</span>
+      <span>Grandma & Sicilian</span><span aria-hidden="true">•</span>
+      <span>Fresh Mozzarella</span><span aria-hidden="true">•</span>
+      <span>Curbside Pickup</span><span aria-hidden="true">•</span>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="about__media reveal">
+      <img src="assets/interior.jpg" alt="Inside Original Joe's Pizzeria — the slice counter and warm, rustic dining room" loading="lazy" />
+      <div class="about__media-tag">
+        <span class="about__media-tag-num">The real</span>
+        <span class="about__media-tag-word">Bronx</span>
+      </div>
+    </div>
+    <div class="about__text reveal">
+      <p class="eyebrow">Our Story</p>
+      <h2 class="section-title">A neighborhood staple,<br />one perfect pie at a time.</h2>
+      <p>Tucked into Williamsbridge Road, Original Joe's has been part of the fabric of the Bronx for years — the kind of corner spot where the counter is stacked with specialty slices and the staff knows your order before you say it.</p>
+      <p>Everything is made the way it should be: dough worked by hand, sauce built from scratch, and mozzarella that actually tastes like something. No grease for grease's sake — just honest, classic New York pizza in a spotless, rustic room that feels like home.</p>
+      <ul class="about__list">
+        <li><span aria-hidden="true">✓</span> Homemade daily — mozzarella sticks locals swear by</li>
+        <li><span aria-hidden="true">✓</span> A huge counter of specialty slices</li>
+        <li><span aria-hidden="true">✓</span> Vegetarian, gluten-free & cauliflower crust options</li>
+        <li><span aria-hidden="true">✓</span> Curbside pickup &amp; delivery</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats">
+    <div class="stat reveal"><span class="stat__num" data-count="4.7" data-decimals="1">4.7</span><span class="stat__label">Star Rating</span></div>
+    <div class="stat reveal"><span class="stat__num" data-count="129" data-suffix="+">129+</span><span class="stat__label">Happy Reviews</span></div>
+    <div class="stat reveal"><span class="stat__num" data-count="40" data-suffix="+">40+</span><span class="stat__label">Menu Favorites</span></div>
+    <div class="stat reveal"><span class="stat__num">10–10</span><span class="stat__label">Open Mon–Sat</span></div>
+  </section>
+
+  <!-- ============ SIGNATURES ============ -->
+  <section class="signatures" id="signatures">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow--center">House Favorites</p>
+      <h2 class="section-title section-title--center">Straight From Our Counter</h2>
+      <p class="section-sub">Real plates from Original Joe's — the specialties regulars order without looking at the board.</p>
+    </div>
+
+    <div class="sig-grid">
+      <article class="sig-card reveal">
+        <div class="sig-card__img" style="background-image:url('assets/pizza-arugula.jpg')"></div>
+        <div class="sig-card__body">
+          <div class="sig-card__top"><h3>Arugula &amp; Balsamic</h3><span class="sig-card__price">$24</span></div>
+          <p>Thin-crust pie crowned with fresh arugula, cherry tomatoes, crumbled cheese and a sweet balsamic drizzle.</p>
+        </div>
+      </article>
+
+      <article class="sig-card reveal">
+        <div class="sig-card__img" style="background-image:url('assets/pizza-white-sausage.jpg')"></div>
+        <div class="sig-card__body">
+          <div class="sig-card__top"><h3>White Sausage &amp; Mushroom</h3><span class="sig-card__price">$26</span></div>
+          <p>Garlicky white pie loaded with savory sausage, roasted mushrooms and dollops of creamy ricotta.</p>
+        </div>
+      </article>
+
+      <article class="sig-card reveal">
+        <div class="sig-card__img" style="background-image:url('assets/pizza-zucchini-chicken.jpg')"></div>
+        <div class="sig-card__body">
+          <div class="sig-card__top"><h3>Zucchini &amp; Chicken White</h3><span class="sig-card__price">$26</span></div>
+          <p>A white pie with tender chicken, fresh zucchini and ricotta — fresh, hearty and a little different.</p>
+        </div>
+      </article>
+
+      <article class="sig-card reveal">
+        <div class="sig-card__img" style="background-image:url('assets/penne-vodka-shrimp.jpg')"></div>
+        <div class="sig-card__body">
+          <div class="sig-card__top"><h3>Penne Vodka &amp; Shrimp</h3><span class="sig-card__price">$21</span></div>
+          <p>Penne in a creamy pink vodka sauce topped with char-grilled shrimp. A full Italian dinner on a plate.</p>
+        </div>
+      </article>
+
+      <article class="sig-card reveal">
+        <div class="sig-card__img" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80')"></div>
+        <div class="sig-card__body">
+          <div class="sig-card__top"><h3>Da Bronx Classic</h3><span class="sig-card__price">$22</span></div>
+          <p>The house flagship. Thin, blistered crust, rich tomato sauce and fresh mozzarella — the taste of the borough.</p>
+        </div>
+      </article>
+
+      <article class="sig-card reveal">
+        <div class="sig-card__img" style="background-image:url('https://images.unsplash.com/photo-1571066811602-716837d681de?auto=format&fit=crop&w=700&q=80')"></div>
+        <div class="sig-card__body">
+          <div class="sig-card__top"><h3>The Grandma</h3><span class="sig-card__price">$24</span></div>
+          <p>Square, pan-pressed and crispy at the edges, with bright sauce ribboned over the cheese. Old-school done right.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="menu" id="menu">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow--center">The Full Menu</p>
+      <h2 class="section-title section-title--center">Something for Everyone</h2>
+      <p class="section-sub">From a quick slice to a full Italian dinner. Prices shown are typical — call to confirm today's board.</p>
+    </div>
+
+    <div class="menu__tabs reveal" role="tablist" aria-label="Menu categories">
+      <button class="menu__tab is-active" data-target="pies" role="tab">Pizzas</button>
+      <button class="menu__tab" data-target="slices" role="tab">By the Slice</button>
+      <button class="menu__tab" data-target="apps" role="tab">Apps & Soups</button>
+      <button class="menu__tab" data-target="salads" role="tab">Salads</button>
+      <button class="menu__tab" data-target="heros" role="tab">Heros & Calzones</button>
+      <button class="menu__tab" data-target="pasta" role="tab">Pasta & Entrées</button>
+      <button class="menu__tab" data-target="sweets" role="tab">Dessert & Drinks</button>
+    </div>
+
+    <div class="menu__panels">
+      <!-- PIES -->
+      <div class="menu__panel is-active" id="pies">
+        <div class="menu-list">
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Da Bronx Classic</span><span class="menu-item__dots"></span><span class="menu-item__price">$22</span></div><p class="menu-item__desc">House tomato sauce &amp; fresh mozzarella on a thin, blistered crust.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Margarita Pie</span><span class="menu-item__dots"></span><span class="menu-item__price">$20</span></div><p class="menu-item__desc">Fresh mozzarella, basil &amp; bright tomato.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Buffalo New York</span><span class="menu-item__dots"></span><span class="menu-item__price">$24</span></div><p class="menu-item__desc">Spicy buffalo chicken with a cool drizzle.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">The Einstein</span><span class="menu-item__dots"></span><span class="menu-item__price">$26</span></div><p class="menu-item__desc">A fully loaded specialty pie.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Indian Village Classic</span><span class="menu-item__dots"></span><span class="menu-item__price">$26</span></div><p class="menu-item__desc">A bold, spiced specialty creation.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Sicilian Pie</span><span class="menu-item__dots"></span><span class="menu-item__price">$24</span></div><p class="menu-item__desc">Thick, airy square with crisp edges.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Grandma Pie</span><span class="menu-item__dots"></span><span class="menu-item__price">$24</span></div><p class="menu-item__desc">Pan-pressed, crispy, ribboned with sauce.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Gluten-Free Pie</span><span class="menu-item__dots"></span><span class="menu-item__price">$16</span></div><p class="menu-item__desc">Same great flavor, gluten-free crust.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Cauliflower Crust</span><span class="menu-item__dots"></span><span class="menu-item__price">$18</span></div><p class="menu-item__desc">Light, crisp veggie-forward crust.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Build Your Own (Plain Pie)</span><span class="menu-item__dots"></span><span class="menu-item__price">from $12</span></div><p class="menu-item__desc">Start classic &amp; add your toppings.</p></div>
+        </div>
+      </div>
+
+      <!-- SLICES -->
+      <div class="menu__panel" id="slices">
+        <div class="menu-list">
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Cheese Slice</span><span class="menu-item__dots"></span><span class="menu-item__price">$3.75</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Specialty Slice</span><span class="menu-item__dots"></span><span class="menu-item__price">$5.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Sicilian Slice</span><span class="menu-item__dots"></span><span class="menu-item__price">$4.50</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Grandma Slice</span><span class="menu-item__dots"></span><span class="menu-item__price">$4.75</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Margarita Slice</span><span class="menu-item__dots"></span><span class="menu-item__price">$5.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">White Slice</span><span class="menu-item__dots"></span><span class="menu-item__price">$5.00</span></div><p class="menu-item__desc">Ricotta, mozzarella &amp; garlic.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">The Robby Special</span><span class="menu-item__dots"></span><span class="menu-item__price">$7.00</span></div><p class="menu-item__desc">The counter's signature loaded slice.</p></div>
+        </div>
+      </div>
+
+      <!-- APPS -->
+      <div class="menu__panel" id="apps">
+        <div class="menu-list">
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Garlic Knots</span><span class="menu-item__dots"></span><span class="menu-item__price">$3.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Mozzarella Sticks</span><span class="menu-item__dots"></span><span class="menu-item__price">$8.00</span></div><p class="menu-item__desc">The ones locals call the best in town.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Buffalo Wings</span><span class="menu-item__dots"></span><span class="menu-item__price">$13.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Fried Calamari</span><span class="menu-item__dots"></span><span class="menu-item__price">$14.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Jamaican Beef Patty</span><span class="menu-item__dots"></span><span class="menu-item__price">$3.50</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Soup of the Day</span><span class="menu-item__dots"></span><span class="menu-item__price">$7.00</span></div><p class="menu-item__desc">Lentil · Chicken Noodle · Minestrone · Pasta Fagioli · Spinach &amp; Red Bean.</p></div>
+        </div>
+      </div>
+
+      <!-- SALADS -->
+      <div class="menu__panel" id="salads">
+        <div class="menu-list">
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">House Salad</span><span class="menu-item__dots"></span><span class="menu-item__price">$7.50</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Caesar Salad</span><span class="menu-item__dots"></span><span class="menu-item__price">$9.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Greek Salad</span><span class="menu-item__dots"></span><span class="menu-item__price">$10.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Chef Salad</span><span class="menu-item__dots"></span><span class="menu-item__price">$11.00</span></div></div>
+        </div>
+      </div>
+
+      <!-- HEROS -->
+      <div class="menu__panel" id="heros">
+        <div class="menu-list">
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Pepperoni Roll</span><span class="menu-item__dots"></span><span class="menu-item__price">$5.50</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Classic Calzone</span><span class="menu-item__dots"></span><span class="menu-item__price">$9.00</span></div><p class="menu-item__desc">Ricotta &amp; mozzarella, baked golden.</p></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Chicken Cutlet Hero</span><span class="menu-item__dots"></span><span class="menu-item__price">$11.50</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Classic Cheeseburger</span><span class="menu-item__dots"></span><span class="menu-item__price">$8.25</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Bacon Cheeseburger Deluxe</span><span class="menu-item__dots"></span><span class="menu-item__price">$12.75</span></div></div>
+        </div>
+      </div>
+
+      <!-- PASTA -->
+      <div class="menu__panel" id="pasta">
+        <div class="menu-list">
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Spaghetti &amp; Marinara</span><span class="menu-item__dots"></span><span class="menu-item__price">$7.50</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Baked Ziti</span><span class="menu-item__dots"></span><span class="menu-item__price">$12.75</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Chicken Cutlet Parm</span><span class="menu-item__dots"></span><span class="menu-item__price">$17.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Eggplant Parm</span><span class="menu-item__dots"></span><span class="menu-item__price">$17.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Eggplant Rollatoni</span><span class="menu-item__dots"></span><span class="menu-item__price">$17.75</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Sausage &amp; Peppers</span><span class="menu-item__dots"></span><span class="menu-item__price">$17.50</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Chicken Francese</span><span class="menu-item__dots"></span><span class="menu-item__price">$18.25</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Chicken Marsala</span><span class="menu-item__dots"></span><span class="menu-item__price">$19.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Shrimp Parm</span><span class="menu-item__dots"></span><span class="menu-item__price">$19.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Shrimp Francese</span><span class="menu-item__dots"></span><span class="menu-item__price">$21.00</span></div></div>
+        </div>
+      </div>
+
+      <!-- SWEETS -->
+      <div class="menu__panel" id="sweets">
+        <div class="menu-list">
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Tiramisu</span><span class="menu-item__dots"></span><span class="menu-item__price">$7.95</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Basque Burnt Cheesecake</span><span class="menu-item__dots"></span><span class="menu-item__price">$7.95</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Mini Cannolis</span><span class="menu-item__dots"></span><span class="menu-item__price">$7.95</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Spumoni Ice Cream</span><span class="menu-item__dots"></span><span class="menu-item__price">$7.95</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Fountain Soda</span><span class="menu-item__dots"></span><span class="menu-item__price">$2.00</span></div></div>
+          <div class="menu-item"><div class="menu-item__head"><span class="menu-item__name">Snapple</span><span class="menu-item__dots"></span><span class="menu-item__price">$2.50</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu__cta reveal">
+      <p>Hungry yet? Order online or call ahead for pickup &amp; delivery.</p>
+      <div class="menu__cta-btns">
+        <a href="#order" class="btn btn--primary">Order Online</a>
+        <a href="tel:+19296005959" class="btn btn--ghost">(929) 600-5959</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ORDER ONLINE ============ -->
+  <section class="order" id="order">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow--center">Get It Delivered</p>
+      <h2 class="section-title section-title--center">Order Online</h2>
+      <p class="section-sub">Pickup or delivery from your favorite app — tap a platform to start your order.</p>
+    </div>
+
+    <div class="order__grid reveal">
+      <a class="order-card order-card--grubhub" href="https://www.grubhub.com/restaurant/original-joes-pizzeria-2136-williamsbridge-rd-bronx/2820468" target="_blank" rel="noopener">
+        <span class="order-card__logo">Grubhub</span>
+        <span class="order-card__tag">Delivery &amp; pickup</span>
+        <span class="order-card__cta">Order now →</span>
+      </a>
+
+      <a class="order-card order-card--seamless" href="https://www.seamless.com/menu/original-joes-pizzeria-2136-williamsbridge-rd-the-bronx/13587712" target="_blank" rel="noopener">
+        <span class="order-card__logo">Seamless</span>
+        <span class="order-card__tag">Delivery &amp; pickup</span>
+        <span class="order-card__cta">Order now →</span>
+      </a>
+
+      <a class="order-card order-card--slice" href="https://slicelife.com/restaurants/ny/bronx/10461/original-joe-s-pizzeria/menu" target="_blank" rel="noopener">
+        <span class="order-card__logo">Slice</span>
+        <span class="order-card__tag">Support local · lower fees</span>
+        <span class="order-card__cta">Order now →</span>
+      </a>
+    </div>
+
+    <p class="order__direct">Or order straight from us at <a href="https://www.originaljoespizzeria.com/" target="_blank" rel="noopener">originaljoespizzeria.com</a> &nbsp;·&nbsp; Call <a href="tel:+19296005959">(929) 600-5959</a></p>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews" id="reviews">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow--center">From the Neighborhood</p>
+      <h2 class="section-title section-title--center">What People Are Saying</h2>
+      <div class="reviews__score">
+        <span class="reviews__stars" aria-hidden="true">★★★★★</span>
+        <span><strong>4.7</strong> / 5 · 129+ reviews</span>
+      </div>
+    </div>
+
+    <div class="reviews__grid">
+      <figure class="review reveal">
+        <div class="review__stars" aria-hidden="true">★★★★★</div>
+        <blockquote>The pizza is first class! The crust is perfect — it snaps instead of biting into a pillow.</blockquote>
+        <figcaption>— Verified Diner</figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review__stars" aria-hidden="true">★★★★★</div>
+        <blockquote>The sauce is just right — not tart, not sweet, never like something out of a jar.</blockquote>
+        <figcaption>— Local Regular</figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review__stars" aria-hidden="true">★★★★★</div>
+        <blockquote>The restaurant is spotless and has a rustic, beautiful, welcoming look. Food is outstanding.</blockquote>
+        <figcaption>— Yelp Review</figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review__stars" aria-hidden="true">★★★★★</div>
+        <blockquote>The entire staff is courteous, friendly and respectful. Best mozzarella sticks in town.</blockquote>
+        <figcaption>— Williamsbridge Neighbor</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="visit" id="visit">
+    <div class="visit__info reveal">
+      <p class="eyebrow">Come Say Hi</p>
+      <h2 class="section-title">Find Us on<br />Williamsbridge Rd</h2>
+
+      <div class="visit__block">
+        <h3>Address</h3>
+        <p>2136 Williamsbridge Rd<br />Bronx, NY 10461</p>
+        <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&query=Original+Joe%27s+Pizzeria+2136+Williamsbridge+Rd+Bronx+NY+10461" target="_blank" rel="noopener">Get Directions →</a>
+      </div>
+
+      <div class="visit__block">
+        <h3>Order &amp; Reservations</h3>
+        <p><a href="tel:+19296005959">(929) 600-5959</a></p>
+        <p class="muted">Curbside pickup &amp; delivery available · Cards accepted</p>
+        <a class="btn btn--primary btn--sm" href="#order">Order Online →</a>
+      </div>
+
+      <div class="visit__block">
+        <h3>Hours</h3>
+        <ul class="hours">
+          <li><span>Monday</span><span>10:00 AM – 10:00 PM</span></li>
+          <li><span>Tuesday</span><span>10:00 AM – 10:00 PM</span></li>
+          <li><span>Wednesday</span><span>10:00 AM – 10:00 PM</span></li>
+          <li><span>Thursday</span><span>10:00 AM – 10:00 PM</span></li>
+          <li><span>Friday</span><span>10:00 AM – 10:00 PM</span></li>
+          <li><span>Saturday</span><span>10:00 AM – 10:00 PM</span></li>
+          <li class="hours__closed"><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="visit__map reveal">
+      <iframe
+        title="Map to Original Joe's Pizzeria"
+        src="https://www.google.com/maps?q=2136+Williamsbridge+Rd,+Bronx,+NY+10461&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+            <circle cx="24" cy="24" r="22" fill="#c1272d"/>
+            <circle cx="24" cy="24" r="22" stroke="#f5c542" stroke-width="2.5"/>
+            <path d="M24 40 L12.5 17 Q24 12 35.5 17 Z" fill="#f5c542"/>
+            <path d="M12.5 17 Q24 11.5 35.5 17" stroke="#9c1d22" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <circle cx="20" cy="20.5" r="1.7" fill="#c1272d"/>
+            <circle cx="28" cy="21.5" r="1.7" fill="#c1272d"/>
+            <circle cx="23.5" cy="28" r="1.7" fill="#c1272d"/>
+          </svg>
+        </span>
+        <p class="footer__tag">Original Joe's Pizzeria</p>
+        <p class="footer__note">Authentic New York pizza, made the right way — a Bronx neighborhood staple.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <a href="#about">About</a>
+        <a href="#signatures">Signatures</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#order">Order Online</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <a href="https://www.google.com/maps/search/?api=1&query=Original+Joe%27s+Pizzeria+2136+Williamsbridge+Rd+Bronx+NY+10461" target="_blank" rel="noopener">2136 Williamsbridge Rd</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Original+Joe%27s+Pizzeria+2136+Williamsbridge+Rd+Bronx+NY+10461" target="_blank" rel="noopener">Bronx, NY 10461</a>
+        <a href="tel:+19296005959">(929) 600-5959</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Hours</h4>
+        <p>Mon – Sat · 10 AM – 10 PM</p>
+        <p>Sunday · Closed</p>
+        <a href="#order" class="btn btn--primary btn--sm">Order Online</a>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <p>© <span id="year"></span> Original Joe's Pizzeria · Bronx, NY. All rights reserved.</p>
+      <p class="footer__fine">Menu &amp; prices are representative and may change — please call to confirm.</p>
+    </div>
+  </footer>
+
+  <a href="tel:+19296005959" class="fab" aria-label="Call Original Joe's">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.53 15.53 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.57 1 1 0 01-.24 1.02l-2.21 2.2z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
